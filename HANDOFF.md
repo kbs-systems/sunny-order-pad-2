@@ -1,3 +1,8 @@
+> **⏸ PROJECT PAUSED — as of December 12, 2026**
+>
+> Dorian has put the Sunny Order Pad standalone-app work on hold for now.
+> **Miles: please let Dorian know when you're ready to start working on it**, and he'll send you the latest item list (it has grown since this repo was last updated) before you begin.
+
 # Handoff: making Sunny Order Pad a standalone app
 
 **For:** Miles · **From:** Dorian (KBS) · **As of:** Nov 5, 2026 (updated with receiving)

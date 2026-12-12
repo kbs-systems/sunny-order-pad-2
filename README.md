@@ -1,3 +1,8 @@
+> **⏸ PROJECT PAUSED — as of December 12, 2026**
+>
+> Dorian has put the Sunny Order Pad standalone-app work on hold for now.
+> **Miles: please let Dorian know when you're ready to start working on it**, and he'll send you the latest item list (it has grown since this repo was last updated) before you begin.
+
 # Sunny Order Pad
 
 A phone-first ordering tool for Sunny Liquor. The people who order stock (Jesus, Armando and Gavino) build an order by tapping items, scanning a barcode, snapping a product photo, or snapping a handwritten list, then send it to the owner, Sunny Singh. Built by Keystone Business Systems (KBS).
